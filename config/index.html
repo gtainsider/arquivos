@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia CONFIG · os ajustes do GTA 6 · GTA Insider</title>
+<meta name="description" content="Os ajustes do GTA 6 pra imagem mais limpa e mira mais firme, no PS5 e no Xbox.">
+<style>
+@font-face { font-family:'Anton'; src:url('../comum/Anton-Regular.ttf') format('truetype'); font-display:swap; }
+:root { --night:#140B2E; --card:#1E1442; --cyan:#22E4F2; --yellow:#FFD84A; --cream:#FFF4E0; --pink:#FF3D7F;
+        --pastel:linear-gradient(90deg,#8C7CF0,#C77DE8,#FF8FC0,#FFB38A); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif; background:var(--night);
+       color:var(--cream); line-height:1.45; }
+.wrap { max-width:560px; margin:0 auto; padding:18px 16px 40px; }
+.handle { display:flex; align-items:center; gap:10px; font-weight:700; font-size:15px; }
+.handle img { width:36px; height:36px; border-radius:50%; border:2px solid rgba(255,255,255,.7); }
+h1 { font-family:'Anton',Impact,sans-serif; font-weight:400; font-size:44px; line-height:1.02; margin:18px 0 10px;
+     text-transform:uppercase; letter-spacing:.01em; }
+h1 .y { color:var(--yellow); } h1 .c { color:var(--cyan); white-space:nowrap; }
+.lead { font-size:16px; opacity:.94; }
+.lead b { color:var(--cyan); }
+h2 { display:inline-block; margin:26px 0 10px; padding:5px 14px; border-radius:20px; background:var(--pastel); color:var(--night);
+     font-size:13px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+.it { background:var(--card); border-radius:14px; padding:12px 14px; margin-bottom:10px; }
+.lab { font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--cyan); opacity:.85; }
+.mn { font-size:17px; font-weight:800; margin-top:2px; overflow-wrap:anywhere; }
+.val { margin-top:8px; font-size:15px; } .val b { color:var(--yellow); font-size:17px; }
+.why { margin-top:4px; font-size:14.5px; opacity:.9; }
+.src { margin-top:6px; font-size:12px; opacity:.55; }
+.note { font-size:13.5px; opacity:.8; margin-top:18px; }
+.srcs { font-size:12px; opacity:.6; margin-top:14px; overflow-wrap:anywhere; }
+
+.bar { position:sticky; top:0; z-index:5; background:rgba(20,11,46,.96); backdrop-filter:blur(6px);
+       padding:10px 16px 12px; border-bottom:1px solid rgba(255,255,255,.12); }
+.bar .in { max-width:560px; margin:0 auto; }
+.bar .q { font-size:14px; font-weight:700; margin-bottom:6px; }
+.sw { display:flex; gap:8px; }
+.sw button { flex:1; min-height:48px; border-radius:12px; border:2px solid #6E5BD6; background:transparent; color:var(--cream);
+             font:800 17px system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif; cursor:pointer; }
+.sw button[aria-pressed="true"] { background:var(--yellow); border-color:var(--yellow); color:var(--night); }
+.pdf { display:block; margin:16px 0 4px; text-align:center; padding:13px; border-radius:12px; background:var(--pink); color:#fff;
+       font-weight:800; font-size:16px; text-decoration:none; }
+html:not(.en) .en, html.en .pt { display:none; }
+</style>
+<script>try{if(localStorage.getItem('gti-idioma-jogo')==='en')document.documentElement.className='en'}catch(e){}</script>
+</head>
+<body>
+<div class="bar"><div class="in"><div class="q">Seu jogo está em:</div>
+<div class="sw"><button type="button" data-l="pt" aria-pressed="true">Português</button><button type="button" data-l="en" aria-pressed="false">Inglês</button></div>
+</div></div>
+<div class="wrap">
+<div class="handle"><img src="../comum/logo.png" alt="">@ogtainsider</div>
+<h1><span class="y">Guia CONFIG</span>: os ajustes do <span class="c">GTA 6</span></h1>
+<p class="lead">O jogo roda travado em <b>30 fps</b> no PS5, no PS5 Pro e no Xbox Series (sem modo gráfico pra escolher). Estes ajustes deixam a imagem mais limpa e a mira mais firme. Vale pro PS5 e pro Xbox.</p>
+<a class="pdf" href="guia-CONFIG.pdf" download>Baixar em PDF</a>
+<h2>Tela</h2><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Desfoque de movimento</span><span class="en">Display › Visual Effects › Motion Blur Strength</span></div>
+<div class="val">Deixe em: <b>0</b></div><div class="why">Vem no 3. A 30 fps o borrão espalha a imagem quando a câmera vira.</div>
+<div class="src">Fontes: KeenGamer, Red Bull, iGeeksBlog</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Efeitos de impacto e de status do jogador</span><span class="en">Display › Visual Effects › Hit / Player Status Effects Intensity</span></div>
+<div class="val">Deixe em: <b>mais baixo (2 a 3)</b></div><div class="why">Vêm no 5. Menos clarão e distorção na tela.</div>
+<div class="src">Fontes: KeenGamer, Red Bull; número só no iGeeksBlog</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Calibração de HDR</span><span class="en">HDR Calibration › Max Brightness / Black Levels / Paper White</span></div>
+<div class="val">Deixe em: <b>2000 · ~20 · 35</b></div><div class="why">Só pra TV de 1.000 nits pra cima. Brilho máximo 2000, nível de preto perto de 20, branco de papel 35. O jogo ignora a calibração do console. No preto: começa no 0 e sobe até o xadrez aparecer.</div>
+<div class="src">Fontes: HDTVTest (método de Vincent Teoh), Wccftech</div></div><h2>Câmera</h2><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Tremor da câmera</span><span class="en">Camera › Comfort › Camera Shake</span></div>
+<div class="val">Deixe em: <b>Desligado</b></div><div class="why">Mira mais firme e menos enjoo.</div>
+<div class="src">Fontes: KeenGamer, Red Bull, iGeeksBlog, TheDroidGuy</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Balanço da câmera</span><span class="en">Camera › Comfort › Camera Bob</span></div>
+<div class="val">Deixe em: <b>3 a 5</b></div><div class="why">Vem no 10. Menos sacudida em sessão longa.</div>
+<div class="src">Fontes: Red Bull, iGeeksBlog</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Câmera cinematográfica em batida e no último tiro</span><span class="en">Camera › Cinematic › Vehicle Crash / Kill Shot Frequency</span></div>
+<div class="val">Deixe em: <b>Mínimo</b></div><div class="why">Vêm no 3 (de 1 a 5). O jogo quase não tira o controle de você.</div>
+<div class="src">Fontes: KeenGamer, Red Bull, iGeeksBlog</div></div><h2>Jogabilidade</h2><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Modo de mira</span><span class="en">Gameplay › Combat › Targeting</span></div>
+<div class="val">Deixe em: <b>Parcial</b></div><div class="why">Puxa a mira pro alvo sem pular sozinha. Iniciante: um guia indica a trava total (Lock-On).</div>
+<div class="src">Fontes: KeenGamer, Red Bull · iGeeksBlog (Lock-On)</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Força da assistência de mira</span><span class="en">Gameplay › Combat › Aim Assist Strength</span></div>
+<div class="val">Deixe em: <b>4</b></div><div class="why">Fica no máximo junto com a Parcial.</div>
+<div class="src">Fontes: Red Bull, KeenGamer</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Assistência de tiro no carro</span><span class="en">Gameplay › Combat › Drive-By Assist</span></div>
+<div class="val">Deixe em: <b>Ligado</b></div><div class="why">Mira sozinha enquanto você dirige.</div>
+<div class="src">Fontes: KeenGamer, Red Bull</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Saque rápido</span><span class="en">Gameplay › Combat › Quick Draw</span></div>
+<div class="val">Deixe em: <b>Ligado</b></div><div class="why">Puxa a última arma mais rápido.</div>
+<div class="src">Fontes: KeenGamer, Red Bull</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Velocidade do movimento</span><span class="en">Gameplay › Movement › Movement Speed (Jog)</span></div>
+<div class="val">Deixe em: <b>Corrida leve</b></div><div class="why">Anda mais rápido sem ficar apertando o L3.</div>
+<div class="src">Fontes: KeenGamer, iGeeksBlog</div></div><h2>Interface</h2><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Legendas</span><span class="en">UI › Subtitles &amp; Captions</span></div>
+<div class="val">Deixe em: <b>Todos os diálogos</b></div><div class="why">Com fundo e nome de quem fala. As vozes são em inglês.</div>
+<div class="src">Fontes: KeenGamer, iGeeksBlog, Red Bull</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Tamanho do texto</span><span class="en">UI Text Size</span></div>
+<div class="val">Deixe em: <b>Médio ou maior</b></div><div class="why">Dá pra ler do sofá.</div>
+<div class="src">Fontes: iGeeksBlog, Red Bull, KeenGamer</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Minimapa</span><span class="en">UI › Navigation</span></div>
+<div class="val">Deixe em: <b>Sempre ligado</b></div><div class="why">O mapa fica na tela no passeio e na perseguição. Um guia prefere o Dinâmico.</div>
+<div class="src">Fontes: Red Bull, iGeeksBlog · KeenGamer (Dinâmico)</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Unidades</span><span class="en">Display › Units of Measurement</span></div>
+<div class="val">Deixe em: <b>Métrico e 24 h</b></div><div class="why">Km, kg, °C e relógio de 24 horas, o padrão do Brasil.</div>
+<div class="src">Fontes: opções: Playday, Red Bull · sugestão: Red Bull</div></div><h2>Controle e áudio</h2><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Sensibilidade da mira</span><span class="en">Controller › Aim Sensitivity</span></div>
+<div class="val">Deixe em: <b>5 a 6</b></div><div class="why">Mira mais precisa.</div>
+<div class="src">Fontes: Red Bull, iGeeksBlog</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Resistência dos gatilhos</span><span class="en">Trigger Effect Intensity / Adaptive Trigger Resistance</span></div>
+<div class="val">Deixe em: <b>Mais baixa</b></div><div class="why">Cansa menos o dedo em sessão longa (o nome do menu muda entre os guias).</div>
+<div class="src">Fontes: KeenGamer, iGeeksBlog</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Volume dos diálogos</span><span class="en">Audio</span></div>
+<div class="val">Deixe em: <b>Alto</b></div><div class="why">Música e efeitos em 7 a 8 pra ouvir as falas.</div>
+<div class="src">Fontes: Red Bull, iGeeksBlog</div></div><h2>Na TV</h2><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Modo de imagem</span><span class="en">TV › Picture Mode › Game</span></div>
+<div class="val">Deixe em: <b>Jogo</b></div><div class="why">Menos atraso no controle.</div>
+<div class="src">Fontes: KeenGamer, Red Bull</div></div><div class="it"><div class="lab">No menu</div>
+<div class="mn"><span class="pt">Suavização de movimento</span><span class="en">TV › Motion Smoothing</span></div>
+<div class="val">Deixe em: <b>Desligada</b></div><div class="why">TruMotion, Motionflow e parecidos: desliga.</div>
+<div class="src">Fontes: KeenGamer, Red Bull</div></div>
+<p class="note">Com o jogo em português, os nomes dos menus foram traduzidos por nós a partir dos guias em inglês e podem mudar um pouco no seu console; se algum estiver diferente, comenta que a gente troca. Com o jogo em inglês, os nomes são os que os guias mostram. Cada ajuste foi conferido em pelo menos dois guias; quando os guias discordam, a gente avisa.</p>
+<p class="srcs"><b>Fontes:</b> KeenGamer (Rafly Wibowo, 18/11/2026) keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro ·
+Red Bull (Phil Briel, 24/11/2026) redbull.com/us-en/gta-6-best-settings-ps5-xbox ·
+iGeeksBlog (Dhruv Bhatnagar, 19/11/2026) igeeksblog.com/best-gta-6-settings ·
+Playday (Jesse Norris, 18/11/2026) playday.one/2026/11/18/all-in-game-options-in-gta-6 ·
+TheDroidGuy (26/11/2026) thedroidguy.com/gta-6-camera-shake-weapon-sway-bob-1298292 ·
+HDTVTest (Mike Wheatley, 21/11/2026) hdtvtest.co.uk/news/is-gta-6-hdr-looking-flat-here-s-the-quick-fix ·
+Wccftech (Alessio Palumbo, 20/11/2026) wccftech.com/grand-theft-auto-vi-hdr-calibration-broken-hdtvtest-vincent-teoh</p>
+<p class="srcs">GTA Insider é independente, sem ligação com a Rockstar Games ou a Take-Two. GTA, Grand Theft Auto e os nomes do jogo são marcas da Take-Two Interactive.</p>
+</div>
+<script>
+(function(){
+  var K='gti-idioma-jogo', bs=document.querySelectorAll('.sw button');
+  function set(l){
+    document.documentElement.classList.toggle('en', l==='en');
+    for (var i=0;i<bs.length;i++) bs[i].setAttribute('aria-pressed', bs[i].getAttribute('data-l')===l ? 'true':'false');
+    try { localStorage.setItem(K, l); } catch(e) {}
+  }
+  var s='pt'; try { s=localStorage.getItem(K)||'pt'; } catch(e) {}
+  set(s);
+  for (var i=0;i<bs.length;i++) bs[i].addEventListener('click', function(){ set(this.getAttribute('data-l')); });
+})();
+</script>
+</body></html>
